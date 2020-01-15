@@ -6,5 +6,5 @@
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :---: | :-----: | :--: |
 | [Day1](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day1) |  +3  |  +   |  +   |  O   |  +1  |  +   |  O   |  +   |  O   |  -   |      |      |      |      | 6/10  |   3/4   |  7   |
 | [Day2](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day2) |  +   |  +   |  +1  |  O   |  +   |  +   |  O   |  +   |  O   |  -   |  +6  |      |      |      | 8/11  |   2/3   |  3   |
-| [Day3](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day1) |  +1  |  -   |  +   |  +2  |  +   |  O   |  +   |  O   |  -   |  -   |      |      |      |      | 5/10  |   2/5   |  4   |
+| [Day3](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day3) |  +1  |  -   |  +   |  +2  |  +   |  O   |  +   |  O   |  -   |  -   |      |      |      |      | 5/10  |   2/5   |  4   |
 
