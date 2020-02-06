@@ -1,3 +1,3 @@
-Welcome to the CrescentRose wiki!
+CrescentRose wiki
 
 [Traning Record](Training)
