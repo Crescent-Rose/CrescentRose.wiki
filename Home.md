@@ -1,3 +1,3 @@
 CrescentRose wiki
 
-[Traning Record](Training)
+[Team Traning Record](TeamTraining)
