@@ -29,6 +29,13 @@
 | Task | <a href="#CF1107F">CF1107F</a> | <a href="#CF1107G">CF1107G</a> | <a href="#CF1081F">CF1081F</a> | <a href="#CF1081G">CF1081G</a> | <a href="#CF1081H">CF1081H</a> | <a href="#CF1073E">CF1073E</a> | <a href="#CF1073F">CF1073F</a> | <a href="#CF1073G">CF1073G</a> | <a href="#CF1065D">CF1065D</a> | <a href="#CF1065E">CF1065E</a> | <a href="#CF1065F">CF1065F</a> | <a href="#CF1065G">CF1065G</a> |
 | Score/Rating | 2700 | 2400 | 2500 | 3000 | 3500 | 2300 | 2800 | 2700 | 2200 | 2200 | 2500 | 2800 |
 | Tag | dp 贪心 | 数据结构 | 性质 构造 | | | | | 虚树 sam | bfs | | 边双 拓扑序递推 | |
+
+[CrescentRose CF+AT #4](https://vjudge.net/contest/359827)
+| Solver | - | (L) | P | L | X | - | (X) | L | - | - | (P) |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF1111D">CF1111D</a> | <a href="#CF1111E">CF1111E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1036G">CF1036G</a> | <a href="#CF1038F">CF1038F</a> | <a href="#CF1027G">CF1027G</a> | <a href="#CF1004E">CF1004E</a> | <a href="#CF1004F">CF1004F</a> | <a href="#ARC075F">ARC075F</a> | <a href="#ARC074E">ARC074E</a> |
+| Score/Rating | 2500 | 2800 | 2500 | 2700 | 2800 | 2900 | 2800 | 2400 | 2900 | 800 | 800 |
+| Tag | | | dp LCP(哈希二分) | | | | | | | | dp |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -124,3 +131,25 @@
 ### <a name="CF1065F">CF1065F</a>
 
 ### <a name="CF1065G">CF1065G</a>
+
+### <a name="CF1111D">CF1111D</a>
+
+### <a name="CF1111E">CF1111E</a>
+
+### <a name="CF1051E">CF1051E</a>
+
+### <a name="CF1051E">CF1051E</a>
+
+### <a name="CF1036G">CF1036G</a>
+
+### <a name="CF1038F">CF1038F</a>
+
+### <a name="CF1027G">CF1027G</a>
+
+### <a name="CF1004E">CF1004E</a>
+
+### <a name="CF1004F">CF1004F</a>
+
+### <a name="ARC075F">ARC075F</a>
+
+### <a name="ARC074E">ARC074E</a>
