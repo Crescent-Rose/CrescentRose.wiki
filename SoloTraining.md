@@ -8,7 +8,7 @@
 
 [CrescentRose CF+AT #2](https://vjudge.net/contest/359249)
 
-| Solver | L | L | (L)/X | (L)/X | (L) | (L) | L | P | P | P | P | P | P |
+| Solver | L | L | (L)/X | (L)/X | L | (L) | L | P | P | P | P | P | P |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1101F">CF1101F</a> | <a href="#CF1101G">CF1101G</a> | <a href="#CF1096E">CF1096E</a> | <a href="#CF1096F">CF1096F</a> | <a href="#CF1096G">CF1096G</a> | <a href="#CF1088F">CF1088F</a> | <a href="#CF1082F">CF1082F</a> | <a href="#ARC071D">ARC071D</a> | <a href="#ARC071E">ARC071E</a> | <a href="#ARC071F">ARC071F</a> | <a href="#ARC073D">ARC073D</a> | <a href="#ARC073E">ARC073E</a> | <a href="#ARC073F">ARC073F</a> |
 | Score/Rating | 2500 | 2400 | 2600 | 2300 | 2400 | 3000 | 2900 | 500 | 600 | 1000 | 400 | 700 | 900 |
