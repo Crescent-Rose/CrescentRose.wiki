@@ -36,6 +36,14 @@
 | Task | <a href="#CF1111D">CF1111D</a> | <a href="#CF1111E">CF1111E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1036G">CF1036G</a> | <a href="#CF1038F">CF1038F</a> | <a href="#CF1027G">CF1027G</a> | <a href="#CF1004E">CF1004E</a> | <a href="#CF1004F">CF1004F</a> | <a href="#ARC075F">ARC075F</a> | <a href="#ARC074E">ARC074E</a> |
 | Score/Rating | 2500 | 2800 | 2500 | 2700 | 2800 | 2900 | 2800 | 2400 | 2900 | 800 | 800 |
 | Tag | | | dp LCP(哈希二分) | | | | | | | | dp |
+
+[CrescentRose CF+AT #6](https://vjudge.net/contest/360035)
+
+| Solver | L | - | L | - | - | P | - | L | - | X | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF1016F">CF1016F</a> | <a href="#CF1016G">CF1016G</a> | <a href="#CF1009G">CF1009G</a> | <a href="#CF1004F">CF1004F</a> | <a href="#CF1000G">CF1000G</a> | <a href="#CF991F">CF991F</a> | <a href="#CF992E">CF992E</a> | <a href="#CF990F">CF990F</a> | <a href="#CF990G">CF990G</a> | <a href="#ARC081E">ARC081E</a> | <a href="#ARC081F">ARC081F</a> |
+| Score/Rating | 2600 | 2800 | 2500 | 2900 | 2800 | 2800 | 2600 | 2500 | 2400 | 600 | 700 |
+| Tag | | | | | | 分析性质 打表 猜结论 | | | | | |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -153,3 +161,25 @@
 ### <a name="ARC075F">ARC075F</a>
 
 ### <a name="ARC074E">ARC074E</a>
+
+### <a name="CF1016F">CF1016F</a>
+
+### <a name="CF1016G">CF1016G</a>
+
+### <a name="CF1009G">CF1009G</a>
+
+### <a name="CF1004F">CF1004F</a>
+
+### <a name="CF1000G">CF1000G</a>
+
+### <a name="CF991F">CF991F</a>
+
+### <a name="CF992E">CF992E</a>
+
+### <a name="CF990F">CF990F</a>
+
+### <a name="CF990G">CF990G</a>
+
+### <a name="ARC081E">ARC081E</a>
+
+### <a name="ARC081F">ARC081F</a>
