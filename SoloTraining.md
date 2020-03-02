@@ -44,6 +44,13 @@
 | Task | <a href="#CF1016F">CF1016F</a> | <a href="#CF1016G">CF1016G</a> | <a href="#CF1009G">CF1009G</a> | <a href="#CF1004F">CF1004F</a> | <a href="#CF1000G">CF1000G</a> | <a href="#CF991F">CF991F</a> | <a href="#CF992E">CF992E</a> | <a href="#CF990F">CF990F</a> | <a href="#CF990G">CF990G</a> | <a href="#ARC081E">ARC081E</a> | <a href="#ARC081F">ARC081F</a> |
 | Score/Rating | 2600 | 2800 | 2500 | 2900 | 2800 | 2800 | 2600 | 2500 | 2400 | 600 | 700 |
 | Tag | | | | | | 分析性质 打表 猜结论 | | | | | |
+
+[CrescentRose CF #7](https://vjudge.net/contest/360166)
+| Solver | L | - | (L) | - | - | - | L | P | L |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF985F">CF985F</a> | <a href="#CF985G">CF985G</a> | <a href="#CF982E">CF982E</a> | <a href="#CF982F">CF982F</a> | <a href="#CF979E">CF979E</a> | <a href="#CF980F">CF980F</a> | <a href="#CF975E">CF975E</a> | <a href="#CF976D">CF976D</a> | <a href="#CF965E">CF965E</a> |
+| Score/Rating | 2400 | 2700 | 2500 | 2800 | 2800 | 2900 | 3000 | 2400 | 2500 |
+| Tag | | | | | | | | 构造 图论 | |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
