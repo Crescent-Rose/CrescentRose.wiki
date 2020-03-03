@@ -51,6 +51,13 @@
 | Task | <a href="#CF985F">CF985F</a> | <a href="#CF985G">CF985G</a> | <a href="#CF982E">CF982E</a> | <a href="#CF982F">CF982F</a> | <a href="#CF979E">CF979E</a> | <a href="#CF980F">CF980F</a> | <a href="#CF975E">CF975E</a> | <a href="#CF976D">CF976D</a> | <a href="#CF965E">CF965E</a> |
 | Score/Rating | 2400 | 2700 | 2500 | 2800 | 2800 | 2900 | 3000 | 2400 | 2500 |
 | Tag | | | | | | | | 构造 图论 | |
+
+[CrescentRose CF+AT #8](https://vjudge.net/contest/360429)
+| Solver | X | - | L | - | - | - | P | P | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF960G">CF960G</a> | <a href="#CF960H">CF960H</a> | <a href="#CF955D">CF955D</a> | <a href="#CF955E">CF955E</a> | <a href="#CF955F">CF955F</a> | <a href="#CF954I">CF954I</a> | <a href="#ARC084D">ARC084D</a> | <a href="#ARC084E">ARC084E</a> | <a href="#ARC084F">ARC084F</a> |
+| Score/Rating | 2800 | 3000 | 2700 | 2900 | 2800 | 2600 | 700 | 800 | 1000 |
+| Tag | | | | | | | 图论 | 构造 计数 | |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -208,3 +215,21 @@
 ### <a name="CF976D">CF976D</a>
 
 ### <a name="CF965E">CF965E</a>
+
+### <a name="CF960G">CF960G</a>
+
+### <a name="CF960H">CF960H</a>
+
+### <a name="CF955D">CF955D</a>
+
+### <a name="CF955E">CF955E</a>
+
+### <a name="CF955F">CF955F</a>
+
+### <a name="CF954I">CF954I</a>
+
+### <a name="ARC084D">ARC084D</a>
+
+### <a name="ARC084E">ARC084E</a>
+
+### <a name="ARC084F">ARC084F</a>
