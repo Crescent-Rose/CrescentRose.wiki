@@ -65,6 +65,13 @@
 | Task | <a href="#CF939F">CF939F</a> | <a href="#CF938F">CF938F</a> | <a href="#CF938G">CF938G</a> | <a href="#CF919F">CF919F</a> | <a href="#CF916D">CF916D</a> | <a href="#CF915G">CF915G</a> | <a href="#CF912C">CF912C</a> | <a href="#CF912E">CF912E</a> | <a href="#ARC082E">ARC082E</a> | <a href="#ARC082F">ARC082F</a> |
 | Score/Rating | 2700 | 2600 | 2900 | 2800 | 2600 | 2500 | 2500 | 2600 | 700 | 700 |
 | Tag | 性质 DP 单调队列 | | | | | | | | | 思维 模拟 |
+
+[CrescentRose CF #10](https://vjudge.net/contest/360915)
+| Solver | P | L | L | - | L | P | X |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#909F">909F</a> | <a href="#903G">903G</a> | <a href="#895E">895E</a> | <a href="#888F">888F</a> | <a href="#888G">888G</a> | <a href="#884E">884E</a> | <a href="#884F">884F</a> |
+| Score/Rating | 2600 | 2700 | 2500 | 2500 | 2300 | 2500 | 2500 |
+| Tag | 暴力 性质 构造 | | | | | 并查集 性质 滚动数组 | |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -260,3 +267,17 @@
 ### <a name="ARC082E">ARC082E</a>
 
 ### <a name="ARC082F">ARC082F</a>
+
+### <a name="909F">909F</a>
+
+### <a name="903G">903G</a>
+
+### <a name="895E">895E</a>
+
+### <a name="888F">888F</a>
+
+### <a name="888G">888G</a>
+
+### <a name="884E">884E</a>
+
+### <a name="884F">884F</a>
