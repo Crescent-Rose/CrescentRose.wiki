@@ -79,6 +79,13 @@
 | Task | <a href="#CF877F">CF877F</a> | <a href="#CF873E">CF873E</a> | <a href="#CF864F">CF864F</a> | <a href="#CF863G">CF863G</a> | <a href="#CF862F">CF862F</a> | <a href="#CF846E">CF846E</a> | <a href="#CF845E">CF845E</a> | <a href="#CF845F">CF845F</a> | <a href="#CF845G">CF845G</a> |
 | Score/Rating | L | - | - | - | - | P | L/X | L | X |
 | Tag | | | | | | 贪心 | | | |
+
+[CrescentRose CF #12](https://vjudge.net/contest/361442)
+| Solver | - | L | X | X | - | L | - | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF842E">CF842E</a> | <a href="#CF839E">CF839E</a> | <a href="#CF837F">CF837F</a> | <a href="#CF837G">CF837G</a> | <a href="#CF835E">CF835E</a> | <a href="#CF835F">CF835F</a> | <a href="#CF832C">CF832C</a> | <a href="#CF832E">CF832E</a> |
+| Score/Rating | 3000 | 2600 | 2500 | 2600 | 2400 | 2400 | 2500 | 2700 |
+| Tag | | | | | | | | |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -306,3 +313,19 @@
 ### <a name="CF845F">CF845F</a>
 
 ### <a name="CF845G">CF845G</a>
+
+### <a name="CF842E">CF842E</a>
+
+### <a name="CF839E">CF839E</a>
+
+### <a name="CF837F">CF837F</a>
+
+### <a name="CF837G">CF837G</a>
+
+### <a name="CF835E">CF835E</a>
+
+### <a name="CF835F">CF835F</a>
+
+### <a name="CF832C">CF832C</a>
+
+### <a name="CF832E">CF832E</a>
