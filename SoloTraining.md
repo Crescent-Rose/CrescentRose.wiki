@@ -86,6 +86,14 @@
 | Task | <a href="#CF842E">CF842E</a> | <a href="#CF839E">CF839E</a> | <a href="#CF837F">CF837F</a> | <a href="#CF837G">CF837G</a> | <a href="#CF835E">CF835E</a> | <a href="#CF835F">CF835F</a> | <a href="#CF832C">CF832C</a> | <a href="#CF832E">CF832E</a> |
 | Score/Rating | 3000 | 2600 | 2500 | 2600 | 2400 | 2400 | 2500 | 2700 |
 | Tag | | | | | | | | |
+
+[CrescentRose CF+AT #13](https://vjudge.net/contest/361786)
+| Solver | X | - | - | - | - | L | - | X | P | - | P | L |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF825F">CF825F</a> | <a href="#CF825G">CF825G</a> | <a href="#CF822E">CF822E</a> | <a href="#CF822F">CF822F</a> | <a href="#CF818G">CF818G</a> | <a href="#CF817F">CF817F</a> | <a href="#CF813D">CF813D</a> | <a href="#CF813F">CF813F</a> | <a href="#ARC090E">ARC090E</a> | <a href="#ARC090F">ARC090F</a> | <a href="#ARC091E">ARC091E</a> | <a href="#ARC091F">ARC091F</a> |
+| Score/Rating | 2400 | 2600 | 2500 | 2700 | 2700 | 2400 | 2700 | 2600 | 700 | 900 | 700 | 900 |
+| Tag | | | | | | | | | 图论 最短路 | | 构造 Dilworth定理 | |
+
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -329,3 +337,27 @@
 ### <a name="CF832C">CF832C</a>
 
 ### <a name="CF832E">CF832E</a>
+
+### <a name="CF825F">CF825F</a>
+
+### <a name="CF825G">CF825G</a>
+
+### <a name="CF822E">CF822E</a>
+
+### <a name="CF822F">CF822F</a>
+
+### <a name="CF818G">CF818G</a>
+
+### <a name="CF817F">CF817F</a>
+
+### <a name="CF813D">CF813D</a>
+
+### <a name="CF813F">CF813F</a>
+
+### <a name="ARC090E">ARC090E</a>
+
+### <a name="ARC090F">ARC090F</a>
+
+### <a name="ARC091E">ARC091E</a>
+
+### <a name="ARC091F">ARC091F</a>
