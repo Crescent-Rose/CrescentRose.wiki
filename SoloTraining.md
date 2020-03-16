@@ -107,6 +107,14 @@
 | Task | <a href="#CF792E">CF792E</a> | <a href="#CF792F">CF792F</a> | <a href="#CF761F">CF761F</a> | <a href="#CF762D">CF762D</a> | <a href="#CF762E">CF762E</a> | <a href="#CF762F">CF762F</a> | <a href="#CF758E">CF758E</a> | <a href="#CF758F">CF758F</a> |
 | Score/Rating | 2400 | 3100 | 2900 | 2400 | 2400 | 2900 | 2900 | 2500 |
 | Tag | | | | DP | | | | |
+
+[CrescentRose CF+AT #16](https://vjudge.net/contest/362595)
+| Solver | - | - | L | L | X | - | - | X | P | P | P | (P) |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF754E">CF754E</a> | <a href="#CF749E">CF749E</a> | <a href="#CF747F">CF747F</a> | <a href="#CF746F">CF746F</a> | <a href="#CF734F">CF734F</a> | <a href="#CF733E">CF733E</a> | <a href="#CF733F">CF733F</a> | <a href="#CF732F">CF732F</a> | <a href="#ARC078E">ARC078E</a> | <a href="#ARC078F">ARC078F</a> | <a href="#ARC080E">ARC080E</a> | <a href="#ARC080F">ARC080F</a> |
+| Score/Rating | 2800 | 2600 | 2600 | 2500 | 2600 | 2500 | 2500 | 2400 | 800 | 900 | 800 | 1200 |
+| Tag | | | | | | | | | 构造 交互 | 图论 状压dp | 贪心 数据结构 | 差分 数论 |
+
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -408,3 +416,27 @@
 ### <a name="CF758E">CF758E</a>
 
 ### <a name="CF758F">CF758F</a>
+
+### <a name="CF754E">CF754E</a>
+
+### <a name="CF749E">CF749E</a>
+
+### <a name="CF747F">CF747F</a>
+
+### <a name="CF746F">CF746F</a>
+
+### <a name="CF734F">CF734F</a>
+
+### <a name="CF733E">CF733E</a>
+
+### <a name="CF733F">CF733F</a>
+
+### <a name="CF732F">CF732F</a>
+
+### <a name="ARC078E">ARC078E</a>
+
+### <a name="ARC078F">ARC078F</a>
+
+### <a name="ARC080E">ARC080E</a>
+
+### <a name="ARC080F">ARC080F</a>
