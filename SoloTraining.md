@@ -94,6 +94,19 @@
 | Score/Rating | 2400 | 2600 | 2500 | 2700 | 2700 | 2400 | 2700 | 2600 | 700 | 900 | 700 | 900 |
 | Tag | | | | | | | | | 图论 最短路 | | 构造 Dilworth定理 | |
 
+[CrescentRose CF #14](https://vjudge.net/contest/362099)
+| Solver | - | - | L | L | X | - | - | - | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF812D">CF812D</a> | <a href="#CF811D">CF811D</a> | <a href="#CF808F">CF808F</a> | <a href="#CF808G">CF808G</a> | <a href="#CF803G">CF803G</a> | <a href="#CF798E">CF798E</a> | <a href="#CF797F">CF797F</a> | <a href="#CF796E">CF796E</a> | <a href="#CF796F">CF796F</a> |
+| Score/Rating | 2700 | 2000 | 2500 | 2300 | 2500 | 2700 | 2600 | 2800 | 2800 |
+| Tag | | | | | | | | | |
+
+[CrescentRose CF #15](https://vjudge.net/contest/362426)
+| Solver | L | - | - | P | L | - | - | X |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF792E">CF792E</a> | <a href="#CF792F">CF792F</a> | <a href="#CF761F">CF761F</a> | <a href="#CF762D">CF762D</a> | <a href="#CF762E">CF762E</a> | <a href="#CF762F">CF762F</a> | <a href="#CF758E">CF758E</a> | <a href="#CF758F">CF758F</a> |
+| Score/Rating | 2400 | 3100 | 2900 | 2400 | 2400 | 2900 | 2900 | 2500 |
+| Tag | | | | DP | | | | |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -361,3 +374,37 @@
 ### <a name="ARC091E">ARC091E</a>
 
 ### <a name="ARC091F">ARC091F</a>
+
+### <a name="CF812D">CF812D</a>
+
+### <a name="CF811D">CF811D</a>
+
+### <a name="CF808F">CF808F</a>
+
+### <a name="CF808G">CF808G</a>
+
+### <a name="CF803G">CF803G</a>
+
+### <a name="CF798E">CF798E</a>
+
+### <a name="CF797F">CF797F</a>
+
+### <a name="CF796E">CF796E</a>
+
+### <a name="CF796F">CF796F</a>
+
+### <a name="CF792E">CF792E</a>
+
+### <a name="CF792F">CF792F</a>
+
+### <a name="CF761F">CF761F</a>
+
+### <a name="CF762D">CF762D</a>
+
+### <a name="CF762E">CF762E</a>
+
+### <a name="CF762F">CF762F</a>
+
+### <a name="CF758E">CF758E</a>
+
+### <a name="CF758F">CF758F</a>
