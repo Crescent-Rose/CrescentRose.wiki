@@ -1,4 +1,4 @@
-CrescentRose CF+AT #1](https://vjudge.net/contest/359067)
+[CrescentRose CF+AT #1](https://vjudge.net/contest/359067)
 
 | Solver | P | L | L | (L) | L | L | L | (L) | X | P | P | P | X | P |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
