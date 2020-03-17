@@ -1,4 +1,4 @@
-[CrescentRose CF+AT #1](https://vjudge.net/contest/359067)
+CrescentRose CF+AT #1](https://vjudge.net/contest/359067)
 
 | Solver | P | L | L | (L) | L | L | L | (L) | X | P | P | P | X | P |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -92,28 +92,30 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF825F">CF825F</a> | <a href="#CF825G">CF825G</a> | <a href="#CF822E">CF822E</a> | <a href="#CF822F">CF822F</a> | <a href="#CF818G">CF818G</a> | <a href="#CF817F">CF817F</a> | <a href="#CF813D">CF813D</a> | <a href="#CF813F">CF813F</a> | <a href="#ARC090E">ARC090E</a> | <a href="#ARC090F">ARC090F</a> | <a href="#ARC091E">ARC091E</a> | <a href="#ARC091F">ARC091F</a> |
 | Score/Rating | 2400 | 2600 | 2500 | 2700 | 2700 | 2400 | 2700 | 2600 | 700 | 900 | 700 | 900 |
-| Tag | | | | | | | | | 图论 最短路 | | 构造 Dilworth定理 | |
+| Tag | | | | | | 数据结构 | | | 图论 最短路 | | 构造 Dilworth定理 | 博弈 |
 
 [CrescentRose CF #14](https://vjudge.net/contest/362099)
+
 | Solver | - | - | L | L | X | - | - | - | - |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF812D">CF812D</a> | <a href="#CF811D">CF811D</a> | <a href="#CF808F">CF808F</a> | <a href="#CF808G">CF808G</a> | <a href="#CF803G">CF803G</a> | <a href="#CF798E">CF798E</a> | <a href="#CF797F">CF797F</a> | <a href="#CF796E">CF796E</a> | <a href="#CF796F">CF796F</a> |
 | Score/Rating | 2700 | 2000 | 2500 | 2300 | 2500 | 2700 | 2600 | 2800 | 2800 |
-| Tag | | | | | | | | | |
+| Tag | | | 二分、网络流 | kmp、dp | | | | | |
 
 [CrescentRose CF #15](https://vjudge.net/contest/362426)
+
 | Solver | L | - | - | P | L | - | - | X |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF792E">CF792E</a> | <a href="#CF792F">CF792F</a> | <a href="#CF761F">CF761F</a> | <a href="#CF762D">CF762D</a> | <a href="#CF762E">CF762E</a> | <a href="#CF762F">CF762F</a> | <a href="#CF758E">CF758E</a> | <a href="#CF758F">CF758F</a> |
 | Score/Rating | 2400 | 3100 | 2900 | 2400 | 2400 | 2900 | 2900 | 2500 |
-| Tag | | | | DP | | | | |
+| Tag | 枚举 计数 | | | DP | 数据结构 | | | |
 
 [CrescentRose CF+AT #16](https://vjudge.net/contest/362595)
-| Solver | - | - | L | L | X | - | - | X | P | P | P | (P) |
+| Solver | - | - | L | L | X | - | (L) | X | P | P | P | (P) |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF754E">CF754E</a> | <a href="#CF749E">CF749E</a> | <a href="#CF747F">CF747F</a> | <a href="#CF746F">CF746F</a> | <a href="#CF734F">CF734F</a> | <a href="#CF733E">CF733E</a> | <a href="#CF733F">CF733F</a> | <a href="#CF732F">CF732F</a> | <a href="#ARC078E">ARC078E</a> | <a href="#ARC078F">ARC078F</a> | <a href="#ARC080E">ARC080E</a> | <a href="#ARC080F">ARC080F</a> |
 | Score/Rating | 2800 | 2600 | 2600 | 2500 | 2600 | 2500 | 2500 | 2400 | 800 | 900 | 800 | 1200 |
-| Tag | | | | | | | | | 构造 交互 | 图论 状压dp | 贪心 数据结构 | 差分 数论 |
+| Tag | | | 组合计数 | 双堆 双指针 | | | 最小生成树 | | 构造 交互 | 图论 状压dp | 贪心 数据结构 | 差分 数论 |
 
 ### <a name="CF1132D">CF1132D</a>
 
