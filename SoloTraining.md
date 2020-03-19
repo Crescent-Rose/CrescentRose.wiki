@@ -117,6 +117,12 @@
 | Score/Rating | 2800 | 2600 | 2600 | 2500 | 2600 | 2500 | 2500 | 2400 | 800 | 900 | 800 | 1200 |
 | Tag | | | 组合计数 | 双堆 双指针 | | | 最小生成树 | | 构造 交互 | 图论 状压dp | 贪心 数据结构 | 差分 数论 |
 
+[CrescentRose CF+AT #17](https://vjudge.net/contest/362949)
+| Solver | - | (L) | - | - | - | X | (X) | P | P | (P) |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF707E">CF707E</a> | <a href="#CF706E">CF706E</a> | <a href="#CF721E">CF721E</a> | <a href="#CF712E">CF712E</a> | <a href="#CF711E">CF711E</a> | <a href="#CF710D">CF710D</a> | <a href="#CF710F">CF710F</a> | <a href="#ARC078E">ARC078E</a> | <a href="#ARC078F">ARC078F</a> | <a href="#ARC080F">ARC080F</a> |
+| Score/Rating | 2500 | 2600 | 2800 | 2700 | 2400 | 2500 | 2700 | 600 | 600 | 800 |
+| Tag | | | | | | | | 构造 | 思维 暴力 | 基环树 mex性质 |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -440,5 +446,25 @@
 ### <a name="ARC078F">ARC078F</a>
 
 ### <a name="ARC080E">ARC080E</a>
+
+### <a name="ARC080F">ARC080F</a>
+
+### <a name="CF707E">CF707E</a>
+
+### <a name="CF706E">CF706E</a>
+
+### <a name="CF721E">CF721E</a>
+
+### <a name="CF712E">CF712E</a>
+
+### <a name="CF711E">CF711E</a>
+
+### <a name="CF710D">CF710D</a>
+
+### <a name="CF710F">CF710F</a>
+
+### <a name="ARC078E">ARC078E</a>
+
+### <a name="ARC078F">ARC078F</a>
 
 ### <a name="ARC080F">ARC080F</a>
