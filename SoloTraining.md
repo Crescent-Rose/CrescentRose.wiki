@@ -123,6 +123,34 @@
 | Task | <a href="#CF707E">CF707E</a> | <a href="#CF706E">CF706E</a> | <a href="#CF721E">CF721E</a> | <a href="#CF712E">CF712E</a> | <a href="#CF711E">CF711E</a> | <a href="#CF710D">CF710D</a> | <a href="#CF710F">CF710F</a> | <a href="#ARC078E">ARC078E</a> | <a href="#ARC078F">ARC078F</a> | <a href="#ARC080F">ARC080F</a> |
 | Score/Rating | 2500 | 2600 | 2800 | 2700 | 2400 | 2500 | 2700 | 600 | 600 | 800 |
 | Tag | | | | | | | | 构造 | 思维 暴力 | 基环树 mex性质 |
+
+[CrescentRose CF+AT #18](https://vjudge.net/contest/363272)
+| Solver | L/X | - | (L) | (X) | L | L | X | (X) | P | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF703E">CF703E</a> | <a href="#CF702F">CF702F</a> | <a href="#CF682E">CF682E</a> | <a href="#CF678F">CF678F</a> | <a href="#CF677E">CF677E</a> | <a href="#CF675E">CF675E</a> | <a href="#CF665F">CF665F</a> | <a href="#CF660F">CF660F</a> | <a href="#ARC088E">ARC088E</a> | <a href="#ARC088F">ARC088F</a> |
+| Score/Rating | 2900 | 2800 | 2600 | 2600 | 2600 | 2500 | 2600 | 2500 | 800 | 900 |
+| Tag | | | | | | | | | 构造 贪心 | |
+
+[CrescentRose CF+AT #19](https://vjudge.net/contest/363515)
+| Solver | L | (L) | (L) | (L) | X/P | (L) | (L) | - | - | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF659G">CF659G</a> | <a href="#CF652E">CF652E</a> | <a href="#CF652F">CF652F</a> | <a href="#CF632E">CF632E</a> | <a href="#CF632F">CF632F</a> | <a href="#CF631E">CF631E</a> | <a href="#CF629E">CF629E</a> | <a href="#CF628F">CF628F</a> | <a href="#ARC095E">ARC095E</a> | <a href="#ARC095F">ARC095F</a> |
+| Score/Rating | 2500 | 2300 | 2800 | 2500 | 2400 | 2500 | 2400 | 2500 | 700 | 900 |
+| Tag | | | | | 图论 三元环 | | | | | |
+
+[CrescentRose AT #20](https://vjudge.net/contest/363937)
+| Solver | L | L | X | (L) | L | - | - | - | P | (P) |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#ARC065E">ARC065E</a> | <a href="#ARC065F">ARC065F</a> | <a href="#ARC064E">ARC064E</a> | <a href="#ARC064F">ARC064F</a> | <a href="#ARC063E">ARC063E</a> | <a href="#ARC063F">ARC063F</a> | <a href="#ARC062E">ARC062E</a> | <a href="#ARC062F">ARC062F</a> | <a href="#ARC060E">ARC060E</a> | <a href="#ARC060F">ARC060F</a> |
+| Score/Rating | 900 | 900 | 600 | 1000 | 800 | 1600 | 900 | 1300 | 700 | 900 |
+| Tag | | | | | | | | | 倍增 | 性质 字符串周期 |
+
+[CrescentRose CF #21](https://vjudge.net/contest/364311)
+| Solver | L | P | - | - | L | - | - | P | P |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF622F">CF622F</a> | <a href="#CF625D">CF625D</a> | <a href="#CF625E">CF625E</a> | <a href="#CF620F">CF620F</a> | <a href="#CF616F">CF616F</a> | <a href="#CF610E">CF610E</a> | <a href="#CF612F">CF612F</a> | <a href="#ARC059E">ARC059E</a> | <a href="#ARC059F">ARC059F</a> |
+| Score/Rating | 2600 | 2400 | 2900 | 2700 | 2700 | 2700 | 2600 | 800 | 800 |
+| Tag | | 构造 分类讨论 | | | | | | DP | DP |
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -468,3 +496,81 @@
 ### <a name="ARC078F">ARC078F</a>
 
 ### <a name="ARC080F">ARC080F</a>
+
+### <a name="CF703E">CF703E</a>
+
+### <a name="CF702F">CF702F</a>
+
+### <a name="CF682E">CF682E</a>
+
+### <a name="CF678F">CF678F</a>
+
+### <a name="CF677E">CF677E</a>
+
+### <a name="CF675E">CF675E</a>
+
+### <a name="CF665F">CF665F</a>
+
+### <a name="CF660F">CF660F</a>
+
+### <a name="ARC088E">ARC088E</a>
+
+### <a name="ARC088F">ARC088F</a>
+
+### <a name="CF659G">CF659G</a>
+
+### <a name="CF652E">CF652E</a>
+
+### <a name="CF652F">CF652F</a>
+
+### <a name="CF632E">CF632E</a>
+
+### <a name="CF632F">CF632F</a>
+
+### <a name="CF631E">CF631E</a>
+
+### <a name="CF629E">CF629E</a>
+
+### <a name="CF628F">CF628F</a>
+
+### <a name="ARC095E">ARC095E</a>
+
+### <a name="ARC095F">ARC095F</a>
+
+### <a name="ARC065E">ARC065E</a>
+
+### <a name="ARC065F">ARC065F</a>
+
+### <a name="ARC064E">ARC064E</a>
+
+### <a name="ARC064F">ARC064F</a>
+
+### <a name="ARC063E">ARC063E</a>
+
+### <a name="ARC063F">ARC063F</a>
+
+### <a name="ARC062E">ARC062E</a>
+
+### <a name="ARC062F">ARC062F</a>
+
+### <a name="ARC060E">ARC060E</a>
+
+### <a name="ARC060F">ARC060F</a>
+
+### <a name="CF622F">CF622F</a>
+
+### <a name="CF625D">CF625D</a>
+
+### <a name="CF625E">CF625E</a>
+
+### <a name="CF620F">CF620F</a>
+
+### <a name="CF616F">CF616F</a>
+
+### <a name="CF610E">CF610E</a>
+
+### <a name="CF612F">CF612F</a>
+
+### <a name="ARC059E">ARC059E</a>
+
+### <a name="ARC059F">ARC059F</a>
