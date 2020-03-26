@@ -4,7 +4,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1132D">CF1132D</a> | <a href="#CF1132E">CF1132E</a> | <a href="#CF1132G">CF1132G</a> | <a href="#CF1131G">CF1131G</a> | <a href="#CF1117D">CF1117D</a> | <a href="#CF1117E">CF1117E</a> | <a href="#CF1117F">CF1117F</a> | <a href="#CF1117G">CF1117G</a> | <a href="#AGC041B">AGC041B</a> | <a href="#AGC041C">AGC041C</a> | <a href="#AGC041D">AGC041D</a> | <a href="#AGC038B">AGC038B</a> | <a href="#AGC038C">AGC038C</a> | <a href="#AGC038D">AGC038D</a> |
 | Score/Rating | 2300 | 2400 | 2600 | 2900 | 2000 | 2200 | 2600 | 2500 | 700 | 900 | 1200 | 700 | 700 | 700 |
-| Tag | 二分 贪心 | 贪心 搜索 | 数据结构 | 并查集 数据结构 dp | 矩阵快速幂 | 交互 字符串 幂次打标签标定 | 状压dp（压过程+结果（bitset）） | 数据结构 | | 人类智慧 思维 | 巧妙转化 DP | 性质 并查集 | | 分类讨论 构造 |
+| Tag | 二分 贪心 | 贪心 搜索 | 数据结构 | 并查集 数据结构 dp | 矩阵快速幂 | 交互 字符串 幂次打标签标定 | 状压dp（压过程+结果（bitset）） | 数据结构 | 二分 贪心 | 人类智慧 思维 | 巧妙转化 DP | 性质 并查集 | 数论 推导 | 分类讨论 构造 |
 
 [CrescentRose CF+AT #2](https://vjudge.net/contest/359249)
 
@@ -12,7 +12,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1101F">CF1101F</a> | <a href="#CF1101G">CF1101G</a> | <a href="#CF1096E">CF1096E</a> | <a href="#CF1096F">CF1096F</a> | <a href="#CF1096G">CF1096G</a> | <a href="#CF1088F">CF1088F</a> | <a href="#CF1082F">CF1082F</a> | <a href="#ARC071D">ARC071D</a> | <a href="#ARC071E">ARC071E</a> | <a href="#ARC071F">ARC071F</a> | <a href="#ARC073D">ARC073D</a> | <a href="#ARC073E">ARC073E</a> | <a href="#ARC073F">ARC073F</a> |
 | Score/Rating | 2500 | 2400 | 2600 | 2300 | 2400 | 3000 | 2900 | 500 | 600 | 1000 | 400 | 700 | 900 |
-| Tag | 决策单调性 dp | 猜结论 线性基 | 容斥 dp | | ntt 快速幂 | 图的性质 lca | tri 树上dp | 数学 推式子 | 性质 思维 | 性质 DP | DP | 分类 贪心 思维 | DP 数据结构 |
+| Tag | 决策单调性 dp | 猜结论 线性基 | 容斥 dp | 组合计数 | ntt 快速幂 | 图的性质 lca | tri 树上dp | 数学 推式子 | 性质 思维 | 性质 DP | DP | 分类 贪心 思维 | DP 数据结构 |
 
 [CrescentRose CF #3](https://vjudge.net/contest/359419)
 
@@ -28,14 +28,14 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1107F">CF1107F</a> | <a href="#CF1107G">CF1107G</a> | <a href="#CF1081F">CF1081F</a> | <a href="#CF1081G">CF1081G</a> | <a href="#CF1081H">CF1081H</a> | <a href="#CF1073E">CF1073E</a> | <a href="#CF1073F">CF1073F</a> | <a href="#CF1073G">CF1073G</a> | <a href="#CF1065D">CF1065D</a> | <a href="#CF1065E">CF1065E</a> | <a href="#CF1065F">CF1065F</a> | <a href="#CF1065G">CF1065G</a> |
 | Score/Rating | 2700 | 2400 | 2500 | 3000 | 3500 | 2300 | 2800 | 2700 | 2200 | 2200 | 2500 | 2800 |
-| Tag | dp 贪心 | 数据结构 | 性质 构造 | | | | | 虚树 sam | bfs | | 边双 拓扑序递推 | |
+| Tag | dp 贪心 | 数据结构 | 性质 构造 | | | 数位DP | | 虚树 sam | bfs | 组合计数 | 边双 拓扑序递推 | |
 
 [CrescentRose CF+AT #5](https://vjudge.net/contest/359827)
 | Solver | - | (L) | P | L | X | - | (X) | L | - | - | (P) |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1111D">CF1111D</a> | <a href="#CF1111E">CF1111E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1036G">CF1036G</a> | <a href="#CF1038F">CF1038F</a> | <a href="#CF1027G">CF1027G</a> | <a href="#CF1004E">CF1004E</a> | <a href="#CF1004F">CF1004F</a> | <a href="#ARC075F">ARC075F</a> | <a href="#ARC074E">ARC074E</a> |
 | Score/Rating | 2500 | 2800 | 2500 | 2700 | 2800 | 2900 | 2800 | 2400 | 2900 | 800 | 800 |
-| Tag | | | dp LCP(哈希二分) | | | | | | | | dp |
+| Tag | | | dp LCP(哈希二分) | | 图论 暴力 | | 数论 群 | | | | dp |
 
 [CrescentRose CF+AT #6](https://vjudge.net/contest/360035)
 
@@ -43,7 +43,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1016F">CF1016F</a> | <a href="#CF1016G">CF1016G</a> | <a href="#CF1009G">CF1009G</a> | <a href="#CF1004F">CF1004F</a> | <a href="#CF1000G">CF1000G</a> | <a href="#CF991F">CF991F</a> | <a href="#CF992E">CF992E</a> | <a href="#CF990F">CF990F</a> | <a href="#CF990G">CF990G</a> | <a href="#ARC081E">ARC081E</a> | <a href="#ARC081F">ARC081F</a> |
 | Score/Rating | 2600 | 2800 | 2500 | 2900 | 2800 | 2800 | 2600 | 2500 | 2400 | 600 | 700 |
-| Tag | | | | | | 分析性质 打表 猜结论 | | | | | |
+| Tag | | | | | | 分析性质 打表 猜结论 | | | | 简单自动机 | |
 
 [CrescentRose CF #7](https://vjudge.net/contest/360166)
 | Solver | L | - | (L) | - | - | - | L | P | L |
@@ -57,7 +57,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF960G">CF960G</a> | <a href="#CF960H">CF960H</a> | <a href="#CF955D">CF955D</a> | <a href="#CF955E">CF955E</a> | <a href="#CF955F">CF955F</a> | <a href="#CF954I">CF954I</a> | <a href="#ARC084D">ARC084D</a> | <a href="#ARC084E">ARC084E</a> | <a href="#ARC084F">ARC084F</a> |
 | Score/Rating | 2800 | 3000 | 2700 | 2900 | 2800 | 2600 | 700 | 800 | 1000 |
-| Tag | | | | | | | 图论 | 构造 计数 | |
+| Tag | 斯特林数 | | | | | | 图论 | 构造 计数 | |
 
 [CrescentRose CF+AT #9](https://vjudge.net/contest/360578)
 | Solver | P | L | - | - | L | L | - | - | - | P |
@@ -71,28 +71,28 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF909F">CF909F</a> | <a href="#CF903G">CF903G</a> | <a href="#CF895E">CF895E</a> | <a href="#CF888F">CF888F</a> | <a href="#CF888G">CF888G</a> | <a href="#CF884E">CF884E</a> | <a href="#CF884F">CF884F</a> |
 | Score/Rating | 2600 | 2700 | 2500 | 2500 | 2300 | 2500 | 2500 |
-| Tag | 暴力 性质 构造 | | | | | 并查集 性质 滚动数组 | |
+| Tag | 暴力 性质 构造 | | | | | 并查集 性质 滚动数组 | 费用流 |
 
 [CrescentRose CF #11](https://vjudge.net/contest/361263)
-| Solver | 2500 | 2500 | 2700 | 3100 | 2800 | 2400 | 2500 | 2600 | 2400 |
+| Solver | L | - | - | - | - | P | L/X | L | X |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF877F">CF877F</a> | <a href="#CF873E">CF873E</a> | <a href="#CF864F">CF864F</a> | <a href="#CF863G">CF863G</a> | <a href="#CF862F">CF862F</a> | <a href="#CF846E">CF846E</a> | <a href="#CF845E">CF845E</a> | <a href="#CF845F">CF845F</a> | <a href="#CF845G">CF845G</a> |
-| Score/Rating | L | - | - | - | - | P | L/X | L | X |
-| Tag | | | | | | 贪心 | | | |
+| Score/Rating | 2500 | 2500 | 2700 | 3100 | 2800 | 2400 | 2500 | 2600 | 2400 |
+| Tag | | | | | | 贪心 | 二分 | | 线性基 |
 
 [CrescentRose CF #12](https://vjudge.net/contest/361442)
 | Solver | - | L | X | X | - | L | - | - |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF842E">CF842E</a> | <a href="#CF839E">CF839E</a> | <a href="#CF837F">CF837F</a> | <a href="#CF837G">CF837G</a> | <a href="#CF835E">CF835E</a> | <a href="#CF835F">CF835F</a> | <a href="#CF832C">CF832C</a> | <a href="#CF832E">CF832E</a> |
 | Score/Rating | 3000 | 2600 | 2500 | 2600 | 2400 | 2400 | 2500 | 2700 |
-| Tag | | | | | | | | |
+| Tag | | | 暴力 | 数据结构 | | | | |
 
 [CrescentRose CF+AT #13](https://vjudge.net/contest/361786)
 | Solver | X | - | - | - | - | L | - | X | P | - | P | L |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF825F">CF825F</a> | <a href="#CF825G">CF825G</a> | <a href="#CF822E">CF822E</a> | <a href="#CF822F">CF822F</a> | <a href="#CF818G">CF818G</a> | <a href="#CF817F">CF817F</a> | <a href="#CF813D">CF813D</a> | <a href="#CF813F">CF813F</a> | <a href="#ARC090E">ARC090E</a> | <a href="#ARC090F">ARC090F</a> | <a href="#ARC091E">ARC091E</a> | <a href="#ARC091F">ARC091F</a> |
 | Score/Rating | 2400 | 2600 | 2500 | 2700 | 2700 | 2400 | 2700 | 2600 | 700 | 900 | 700 | 900 |
-| Tag | | | | | | 数据结构 | | | 图论 最短路 | | 构造 Dilworth定理 | 博弈 |
+| Tag | KMP DP | | | | | 数据结构 | | 线段树 并查集 | 图论 最短路 | | 构造 Dilworth定理 | 博弈 |
 
 [CrescentRose CF #14](https://vjudge.net/contest/362099)
 
@@ -100,7 +100,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF812D">CF812D</a> | <a href="#CF811D">CF811D</a> | <a href="#CF808F">CF808F</a> | <a href="#CF808G">CF808G</a> | <a href="#CF803G">CF803G</a> | <a href="#CF798E">CF798E</a> | <a href="#CF797F">CF797F</a> | <a href="#CF796E">CF796E</a> | <a href="#CF796F">CF796F</a> |
 | Score/Rating | 2700 | 2000 | 2500 | 2300 | 2500 | 2700 | 2600 | 2800 | 2800 |
-| Tag | | | 二分、网络流 | kmp、dp | | | | | |
+| Tag | | | 二分、网络流 | kmp、dp | 线段树 | | | | |
 
 [CrescentRose CF #15](https://vjudge.net/contest/362426)
 
@@ -108,21 +108,21 @@
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF792E">CF792E</a> | <a href="#CF792F">CF792F</a> | <a href="#CF761F">CF761F</a> | <a href="#CF762D">CF762D</a> | <a href="#CF762E">CF762E</a> | <a href="#CF762F">CF762F</a> | <a href="#CF758E">CF758E</a> | <a href="#CF758F">CF758F</a> |
 | Score/Rating | 2400 | 3100 | 2900 | 2400 | 2400 | 2900 | 2900 | 2500 |
-| Tag | 枚举 计数 | | | DP | 数据结构 | | | |
+| Tag | 枚举 计数 | | | DP | 数据结构 | | | 暴力 |
 
 [CrescentRose CF+AT #16](https://vjudge.net/contest/362595)
 | Solver | - | - | L | L | X | - | (L) | X | P | P | P | (P) |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF754E">CF754E</a> | <a href="#CF749E">CF749E</a> | <a href="#CF747F">CF747F</a> | <a href="#CF746F">CF746F</a> | <a href="#CF734F">CF734F</a> | <a href="#CF733E">CF733E</a> | <a href="#CF733F">CF733F</a> | <a href="#CF732F">CF732F</a> | <a href="#ARC078E">ARC078E</a> | <a href="#ARC078F">ARC078F</a> | <a href="#ARC080E">ARC080E</a> | <a href="#ARC080F">ARC080F</a> |
 | Score/Rating | 2800 | 2600 | 2600 | 2500 | 2600 | 2500 | 2500 | 2400 | 800 | 900 | 800 | 1200 |
-| Tag | | | 组合计数 | 双堆 双指针 | | | 最小生成树 | | 构造 交互 | 图论 状压dp | 贪心 数据结构 | 差分 数论 |
+| Tag | | | 组合计数 | 双堆 双指针 | 构造 | | 最小生成树 | 边双连通 | 构造 交互 | 图论 状压dp | 贪心 数据结构 | 差分 数论 |
 
 [CrescentRose CF+AT #17](https://vjudge.net/contest/362949)
 | Solver | - | (L) | - | - | - | X | (X) | P | P | (P) |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF707E">CF707E</a> | <a href="#CF706E">CF706E</a> | <a href="#CF721E">CF721E</a> | <a href="#CF712E">CF712E</a> | <a href="#CF711E">CF711E</a> | <a href="#CF710D">CF710D</a> | <a href="#CF710F">CF710F</a> | <a href="#ARC078E">ARC078E</a> | <a href="#ARC078F">ARC078F</a> | <a href="#ARC080F">ARC080F</a> |
 | Score/Rating | 2500 | 2600 | 2800 | 2700 | 2400 | 2500 | 2700 | 600 | 600 | 800 |
-| Tag | | | | | | | | 构造 | 思维 暴力 | 基环树 mex性质 |
+| Tag | | | | | | 数数 爆long long | LCT 广义SAM | 构造 | 思维 暴力 | 基环树 mex性质 |
 
 [CrescentRose CF+AT #18](https://vjudge.net/contest/363272)
 | Solver | L/X | - | (L) | (X) | L | L | X | (X) | P | - |
