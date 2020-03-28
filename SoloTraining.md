@@ -151,6 +151,14 @@
 | Task | <a href="#CF622F">CF622F</a> | <a href="#CF625D">CF625D</a> | <a href="#CF625E">CF625E</a> | <a href="#CF620F">CF620F</a> | <a href="#CF616F">CF616F</a> | <a href="#CF610E">CF610E</a> | <a href="#CF612F">CF612F</a> | <a href="#ARC059E">ARC059E</a> | <a href="#ARC059F">ARC059F</a> |
 | Score/Rating | 2600 | 2400 | 2900 | 2700 | 2700 | 2700 | 2600 | 800 | 800 |
 | Tag | | 构造 分类讨论 | | | | | | DP | DP |
+
+[CrescentRose CF+51+AT #22](https://vjudge.net/contest/364986)
+| Solver | - | (P) | - | L | X | - | - | - | L | L/X | L | P | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF609F">CF609F</a> | <a href="#CF600F">CF600F</a> | <a href="#CF596F">CF596F</a> | <a href="#CF596E">CF596E</a> | <a href="#CF598F">CF598F</a> | <a href="#51Nod1947">51Nod1947</a> | <a href="#51Nod1838">51Nod1838</a> | <a href="#51Nod1690">51Nod1690</a> | <a href="#51Nod1654">51Nod1654</a> | <a href="#51Nod1652">51Nod1652</a> | <a href="#51Nod1651">51Nod1651</a> | <a href="#CADDi2018E">CADDi2018E</a> | <a href="#CADDi2018F">CADDi2018F</a> |
+| Score/Rating | 2500 | 2900 | 2500 | 2900 | 2900 | level6 | level6 | level6 | level6 | level6 | level6 | 800 | 900 |
+| Tag | | 图论 二分图性质 | | | | | | | | | | 贪心 链表 | |
+
 ### <a name="CF1132D">CF1132D</a>
 
 ### <a name="CF1132E">CF1132E</a>
@@ -574,3 +582,29 @@
 ### <a name="ARC059E">ARC059E</a>
 
 ### <a name="ARC059F">ARC059F</a>
+
+### <a name="CF609F">CF609F</a>
+
+### <a name="CF600F">CF600F</a>
+
+### <a name="CF596F">CF596F</a>
+
+### <a name="CF596E">CF596E</a>
+
+### <a name="CF598F">CF598F</a>
+
+### <a name="51Nod1947">51Nod1947</a>
+
+### <a name="51Nod1838">51Nod1838</a>
+
+### <a name="51Nod1690">51Nod1690</a>
+
+### <a name="51Nod1654">51Nod1654</a>
+
+### <a name="51Nod1652">51Nod1652</a>
+
+### <a name="51Nod1651">51Nod1651</a>
+
+### <a name="CADDi2018E">CADDi2018E</a>
+
+### <a name="CADDi2018F">CADDi2018F</a>
