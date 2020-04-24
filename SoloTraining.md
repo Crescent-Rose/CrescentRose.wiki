@@ -166,6 +166,54 @@
 | Score/Rating | 2800 | 2800 | 2900 | 3300 | 2400 | 3000 | 3100 | 600 | 800 | 900 | 900 | level6 | level6 | level6 | level6 | level6 | level6 |
 | Tag | | | | | | | | | | | | | | | | | |
 
+[CrescentRose CF+51 #24](https://vjudge.net/contest/365413)
+| Solver | - | - | - | - | - | P | - | - | (P) | P | (L) | X/L | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF674C">CF674C</a> | <a href="#CF674D">CF674D</a> | <a href="#CF674E">CF674E</a> | <a href="#CF674F">CF674F</a> | <a href="#CF674G">CF674G</a> | <a href="#CF671C">CF671C</a> | <a href="#CF671D">CF671D</a> | <a href="#CF671E">CF671E</a> | <a href="#51Nod1776">51Nod1776</a> | <a href="#51Nod1660">51Nod1660</a> | <a href="#51Nod1817">51Nod1817</a> | <a href="#51Nod1642">51Nod1642</a> | <a href="#51Nod1688">51Nod1688</a> |
+| Score/Rating | 2500 | 2900 | 2600 | 2900 | 3100 | 2700 | 2800 | 3300 | level6 | level6 | level6 | level6 | level6 |
+| Tag | | | | | | | | | | | | | |
+
+[CrescentRose CF+51 #25](https://vjudge.net/contest/365785)
+| Solver | (L) | - | - | - | - | - | (L) | - | (P)/(L) | L | X | (L) | P |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF679C">CF679C</a> | <a href="#CF679D">CF679D</a> | <a href="#CF679E">CF679E</a> | <a href="#CF685C">CF685C</a> | <a href="#CF685D">CF685D</a> | <a href="#CF685E">CF685E</a> | <a href="#51Nod1734">51Nod1734</a> | <a href="#51Nod1738">51Nod1738</a> | <a href="#51Nod2211">51Nod2211</a> | <a href="#51Nod1601">51Nod1601</a> | <a href="#51Nod1752">51Nod1752</a> | <a href="#51Nod1547">51Nod1547</a> | <a href="#51Nod1661">51Nod1661</a> |
+| Score/Rating | 2500 | 2900 | 3100 | 2800 | 2600 | 2700 | level6 | level6 | level6 | level6 | level6 | level6 | level6 |
+| Tag | | | | | | | | | | | | | |
+
+[CrescentRose CF+51 #26](https://vjudge.net/contest/366162)
+| Solver | X | - | - | - | - | (L) | X/L | - | P/L |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF687D">CF687D</a> | <a href="#CF687E">CF687E</a> | <a href="#51Nod2883">51Nod2883</a> | <a href="#51Nod2885">51Nod2885</a> | <a href="#51Nod1839">51Nod1839</a> | <a href="#51Nod2941">51Nod2941</a> | <a href="#51Nod2936">51Nod2936</a> | <a href="#51Nod1738">51Nod1738</a> | <a href="#51Nod1692">51Nod1692</a> |
+| Score/Rating | 2500 | 2900 | level6 | level6 | level6 | level6 | level6 | level6 | level6 |
+| Tag | | | | | | | | | |
+
+[CrescentRose 51 #27](https://vjudge.net/contest/367045)
+| Solver | P | X | - | P | - |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#51Nod1254">51Nod1254</a> | <a href="#51Nod1439">51Nod1439</a> | <a href="#51Nod1773">51Nod1773</a> | <a href="#51Nod1685">51Nod1685</a> | <a href="#51Nod1033">51Nod1033</a> |
+| Score/Rating | level6 | level6 | level6 | level6 | level6 |
+| Tag | | | | | |
+
+[CrescentRose CF+51 #28](https://vjudge.net/contest/367387)
+| Solver | L | - | - | - | - | - | X | P | - | - | P |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#CF696D">CF696D</a> | <a href="#CF696E">CF696E</a> | <a href="#CF696F">CF696F</a> | <a href="#CF698C">CF698C</a> | <a href="#CF698D">CF698D</a> | <a href="#CF698E">CF698E</a> | <a href="#CF698F">CF698F</a> | <a href="#51Nod1515">51Nod1515</a> | <a href="#51Nod1363">51Nod1363</a> | <a href="#51Nod1053">51Nod1053</a> | <a href="#51Nod1693">51Nod1693</a> |
+| Score/Rating | 2700 | 2900 | 3200 | 2700 | 2800 | 2800 | 3000 | level6 | level6 | level6 | level6 |
+| Tag | | | | | | | | | | | |
+
+[CrescentRose 51 #29](https://vjudge.net/contest/367996)
+| Solver | X | L | (P) | - | - | - | - | - |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#51Nod2852">51Nod2852</a> | <a href="#51Nod2853">51Nod2853</a> | <a href="#51Nod2854">51Nod2854</a> | <a href="#51Nod2626">51Nod2626</a> | <a href="#51Nod2039">51Nod2039</a> | <a href="#51Nod1943">51Nod1943</a> | <a href="#51Nod1965">51Nod1965</a> | <a href="#51Nod1982">51Nod1982</a> |
+| Score/Rating | level6 | level6 | level6 | level6 | level6 | level6 | level6 | level6 |
+| Tag | | | | | | | | |
+
+[CrescentRose 51 #30](https://vjudge.net/contest/369003)
+| Solver | X | - | X | P/L | - |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| Task | <a href="#51Nod2970">51Nod2970</a> | <a href="#51Nod1397">51Nod1397</a> | <a href="#51Nod1368">51Nod1368</a> | <a href="#51Nod1371">51Nod1371</a> | <a href="#51Nod1329">51Nod1329</a> |
+| Score/Rating | level6 | level6 | level6 | level6 | level6 |
+| Tag | | | | | |
 
 ### <a name="CF1132D">CF1132D</a>
 
@@ -650,3 +698,131 @@
 ### <a name="51Nod2217">51Nod2217</a>
 
 ### <a name="51Nod1665">51Nod1665</a>
+
+### <a name="CF674C">CF674C</a>
+
+### <a name="CF674D">CF674D</a>
+
+### <a name="CF674E">CF674E</a>
+
+### <a name="CF674F">CF674F</a>
+
+### <a name="CF674G">CF674G</a>
+
+### <a name="CF671C">CF671C</a>
+
+### <a name="CF671D">CF671D</a>
+
+### <a name="CF671E">CF671E</a>
+
+### <a name="51Nod1776">51Nod1776</a>
+
+### <a name="51Nod1660">51Nod1660</a>
+
+### <a name="51Nod1817">51Nod1817</a>
+
+### <a name="51Nod1642">51Nod1642</a>
+
+### <a name="51Nod1688">51Nod1688</a>
+
+### <a name="CF679C">CF679C</a>
+
+### <a name="CF679D">CF679D</a>
+
+### <a name="CF679E">CF679E</a>
+
+### <a name="CF685C">CF685C</a>
+
+### <a name="CF685D">CF685D</a>
+
+### <a name="CF685E">CF685E</a>
+
+### <a name="51Nod1734">51Nod1734</a>
+
+### <a name="51Nod1738">51Nod1738</a>
+
+### <a name="51Nod2211">51Nod2211</a>
+
+### <a name="51Nod1601">51Nod1601</a>
+
+### <a name="51Nod1752">51Nod1752</a>
+
+### <a name="51Nod1547">51Nod1547</a>
+
+### <a name="51Nod1661">51Nod1661</a>
+
+### <a name="CF687D">CF687D</a>
+
+### <a name="CF687E">CF687E</a>
+
+### <a name="51Nod2883">51Nod2883</a>
+
+### <a name="51Nod2885">51Nod2885</a>
+
+### <a name="51Nod1839">51Nod1839</a>
+
+### <a name="51Nod2941">51Nod2941</a>
+
+### <a name="51Nod2936">51Nod2936</a>
+
+### <a name="51Nod1738">51Nod1738</a>
+
+### <a name="51Nod1692">51Nod1692</a>
+
+### <a name="51Nod1254">51Nod1254</a>
+
+### <a name="51Nod1439">51Nod1439</a>
+
+### <a name="51Nod1773">51Nod1773</a>
+
+### <a name="51Nod1685">51Nod1685</a>
+
+### <a name="51Nod1033">51Nod1033</a>
+
+### <a name="CF696D">CF696D</a>
+
+### <a name="CF696E">CF696E</a>
+
+### <a name="CF696F">CF696F</a>
+
+### <a name="CF698C">CF698C</a>
+
+### <a name="CF698D">CF698D</a>
+
+### <a name="CF698E">CF698E</a>
+
+### <a name="CF698F">CF698F</a>
+
+### <a name="51Nod1515">51Nod1515</a>
+
+### <a name="51Nod1363">51Nod1363</a>
+
+### <a name="51Nod1053">51Nod1053</a>
+
+### <a name="51Nod1693">51Nod1693</a>
+
+### <a name="51Nod2852">51Nod2852</a>
+
+### <a name="51Nod2853">51Nod2853</a>
+
+### <a name="51Nod2854">51Nod2854</a>
+
+### <a name="51Nod2626">51Nod2626</a>
+
+### <a name="51Nod2039">51Nod2039</a>
+
+### <a name="51Nod1943">51Nod1943</a>
+
+### <a name="51Nod1965">51Nod1965</a>
+
+### <a name="51Nod1982">51Nod1982</a>
+
+### <a name="51Nod2970">51Nod2970</a>
+
+### <a name="51Nod1397">51Nod1397</a>
+
+### <a name="51Nod1368">51Nod1368</a>
+
+### <a name="51Nod1371">51Nod1371</a>
+
+### <a name="51Nod1329">51Nod1329</a>
