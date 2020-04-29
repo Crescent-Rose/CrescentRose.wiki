@@ -11,3 +11,10 @@
 | [Day6](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day6) | <font color="green">+</font>  | <font color="yellow">O</font> | <font color="green">+</font>  | <font color="green">+3</font> | <font color="yellow">O</font> | <font color="green">+</font>  | <font color="green">+</font>  | <font color="yellow">O</font> | <font color="green">+</font>  | <font color="green">+</font>  | <font color="green">+</font>  | <font color="green">+</font> | <font color="green">+2</font> | <font color="green">+</font> | 11/14 |   3/3   |  5   |
 | [Day7](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day7) | <font color="green">+1</font> |  <font color="red">-</font>   | <font color="green">+4</font> |  <font color="red">-</font>   |               -               |  <font color="red">-</font>   | <font color="green">+1</font> | <font color="green">+2</font> |  <font color="red">-</font>   |  <font color="red">-</font>   | <font color="green">+</font>  | <font color="green">+</font> |               /               |              /               | 6/12  |   0/6   |  8   |
 
+
+### Codeforces Gym [Code](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Gym)
+| Contest | Solve | Upsolve | A | B | C | D | E | F | G | H | I | J | K | L | M |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| [Semana i 2019](https://codeforces.com/gym/102409)| 11/11| 0/0 | + | +1 | + | +1 | + | + | + | + | + | +1 | +1 | / | / |
+| [Radewoosh+mnbvmar Contest](https://codeforces.com/gym/102341)| 5/12 | 1/7 | + | - | +4 | - | - | - | O | +8 | - | +2 | +11 | - | / |
+| | | | | | | | | | | | | | | | |
