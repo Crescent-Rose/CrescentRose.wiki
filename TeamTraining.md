@@ -12,6 +12,15 @@
 | [Day7](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Wannafly2020/Day7) | <font color="green">+1</font> |  <font color="red">-</font>   | <font color="green">+4</font> |  <font color="red">-</font>   |               -               |  <font color="red">-</font>   | <font color="green">+1</font> | <font color="green">+2</font> |  <font color="red">-</font>   |  <font color="red">-</font>   | <font color="green">+</font>  | <font color="green">+</font> |               /               |              /               | 6/12  |   0/6   |  8   |
 
 
+### ByteCamp2020 [Link](http://bytedance2020.workshops.it-edu.mipt.ru/)
+| Day | Rank | Solve | Upsolve | A | B | C | D | E | F | G | H | I | J | K | L | M |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Day1 | 28/58 | 8/12 | 2/4 | +2 | + | + | +2 | O | O | - | +2 | +2 | + | + | - | / |
+| Day2 | 26/58 | 7/13 | 1/6 | + | O | +4 | +1 | + | - | - | + | +10 | - | - | +2 | - |
+| Day3 |  | | | | | | | | | | | | | | | |
+| Day4 |  | | | | | | | | | | | | | | | |
+| Day5 |  | | | | | | | | | | | | | | | |
+
 ### Codeforces Gym [Code](https://github.com/Crescent-Rose/CrescentRose/tree/master/Training/Gym)
 | Contest | Solve | Upsolve | A | B | C | D | E | F | G | H | I | J | K | L | M |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|

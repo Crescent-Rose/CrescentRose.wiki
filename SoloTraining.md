@@ -16,19 +16,19 @@
 
 [CrescentRose CF #3](https://vjudge.net/contest/359419)
 
-| Solver | L | (X) | L | - | (L) | (L) | - | (L) | - |
+| Solver | L | (X) | L | (P) | (L) | (L) | (P) | (L) | - |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1080E">CF1080E</a> | <a href="#CF1080F">CF1080F</a> | <a href="#CF1061E">CF1061E</a> | <a href="#CF1061F">CF1061F</a> | <a href="#CF1076F">CF1076F</a> | <a href="#CF1076G">CF1076G</a> | <a href="#CF1062F">CF1062F</a> | <a href="#CF1043F">CF1043F</a> | <a href="#CF1043G">CF1043G</a> |
 | Score/Rating | 2400 | 2700 | 2800 | 2400 | 2500 | 2700 | 3000 | 2500 | 3500 |
-| Tag | 哈希 manachar | 主席树 | 上下界最大费用流 | | 分类 dp | 状压博弈 数据结构 | | 容斥 计数 | |
+| Tag | 哈希 manachar | 主席树 | 上下界最大费用流 | 交互 随机 构造 | 分类 dp | 状压博弈 数据结构 | 图论 拓扑序 性质 | 容斥 计数 | |
 
 [CrescentRose CF #4](https://vjudge.net/contest/359653)
 
-| Solver | L | P/(L) | (P) | - | - | X/(L) | - | L | L | L/X | L | - |
+| Solver | L | P/(L) | (P) | - | - | X/(L) | (P) | L | L | L/X | L | - |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1107F">CF1107F</a> | <a href="#CF1107G">CF1107G</a> | <a href="#CF1081F">CF1081F</a> | <a href="#CF1081G">CF1081G</a> | <a href="#CF1081H">CF1081H</a> | <a href="#CF1073E">CF1073E</a> | <a href="#CF1073F">CF1073F</a> | <a href="#CF1073G">CF1073G</a> | <a href="#CF1065D">CF1065D</a> | <a href="#CF1065E">CF1065E</a> | <a href="#CF1065F">CF1065F</a> | <a href="#CF1065G">CF1065G</a> |
 | Score/Rating | 2700 | 2400 | 2500 | 3000 | 3500 | 2300 | 2800 | 2700 | 2200 | 2200 | 2500 | 2800 |
-| Tag | dp 贪心 | 数据结构 | 性质 构造 | | | 数位DP | | 虚树 sam | bfs | 组合计数 | 边双 拓扑序递推 | |
+| Tag | dp 贪心 | 数据结构 | 性质 构造 | | | 数位DP | 图论 性质 树直径 | 虚树 sam | bfs | 组合计数 | 边双 拓扑序递推 | |
 
 [CrescentRose CF+AT #5](https://vjudge.net/contest/359827)
 | Solver | - | (L) | P | L | X | - | (X) | L | (X) | - | (P) |
