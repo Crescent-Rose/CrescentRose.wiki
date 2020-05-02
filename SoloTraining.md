@@ -16,11 +16,11 @@
 
 [CrescentRose CF #3](https://vjudge.net/contest/359419)
 
-| Solver | L | - | L | - | (L) | (L) | - | (L) | - |
+| Solver | L | (X) | L | - | (L) | (L) | - | (L) | - |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1080E">CF1080E</a> | <a href="#CF1080F">CF1080F</a> | <a href="#CF1061E">CF1061E</a> | <a href="#CF1061F">CF1061F</a> | <a href="#CF1076F">CF1076F</a> | <a href="#CF1076G">CF1076G</a> | <a href="#CF1062F">CF1062F</a> | <a href="#CF1043F">CF1043F</a> | <a href="#CF1043G">CF1043G</a> |
 | Score/Rating | 2400 | 2700 | 2800 | 2400 | 2500 | 2700 | 3000 | 2500 | 3500 |
-| Tag | 哈希 manachar | | 上下界最大费用流 | | 分类 dp | 状压博弈 数据结构 | | 容斥 计数 | |
+| Tag | 哈希 manachar | 主席树 | 上下界最大费用流 | | 分类 dp | 状压博弈 数据结构 | | 容斥 计数 | |
 
 [CrescentRose CF #4](https://vjudge.net/contest/359653)
 
