@@ -31,11 +31,11 @@
 | Tag | dp 贪心 | 数据结构 | 性质 构造 | | | 数位DP | | 虚树 sam | bfs | 组合计数 | 边双 拓扑序递推 | |
 
 [CrescentRose CF+AT #5](https://vjudge.net/contest/359827)
-| Solver | - | (L) | P | L | X | - | (X) | L | - | - | (P) |
+| Solver | - | (L) | P | L | X | - | (X) | L | (X) | - | (P) |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Task | <a href="#CF1111D">CF1111D</a> | <a href="#CF1111E">CF1111E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1051E">CF1051E</a> | <a href="#CF1036G">CF1036G</a> | <a href="#CF1038F">CF1038F</a> | <a href="#CF1027G">CF1027G</a> | <a href="#CF1004E">CF1004E</a> | <a href="#CF1004F">CF1004F</a> | <a href="#ARC075F">ARC075F</a> | <a href="#ARC074E">ARC074E</a> |
 | Score/Rating | 2500 | 2800 | 2500 | 2700 | 2800 | 2900 | 2800 | 2400 | 2900 | 800 | 800 |
-| Tag | | | dp LCP(哈希二分) | | 图论 暴力 | | 数论 群 | | | | dp |
+| Tag | | | dp LCP(哈希二分) | | 图论 暴力 | | 数论 群 | | 线段树 | | dp |
 
 [CrescentRose CF+AT #6](https://vjudge.net/contest/360035)
 
